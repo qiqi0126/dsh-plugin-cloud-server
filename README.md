@@ -559,3 +559,11 @@ Released under the [Apache License 2.0](LICENSE); `LICENSE` contains the complet
 ### Disclaimer
 
 This plugin runs commands, transfers files and writes files on remote servers over SSH and therefore has real system-changing capability. Users must ensure they are authorized to operate each target server and are responsible for commands, approval decisions, account permissions, network exposure and backups. The authors accept no liability for loss caused by misuse, destructive commands, server misconfiguration, data loss, service interruption or third-party platform behavior. Validate in a test environment before using it on production servers.
+
+---
+
+## 更多项目 · More Projects
+
+**qiqi0126** 持续发布 DeepSeek Harness 插件、Windows 桌面自动化、Agent 技能与独立游戏。浏览全部项目与中英双语介绍：[github.com/qiqi0126](https://github.com/qiqi0126)
+
+**qiqi0126** keeps shipping DeepSeek Harness plugins, Windows desktop automation, agent skills and indie games. Browse every project with bilingual docs at [github.com/qiqi0126](https://github.com/qiqi0126).
