@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cloud Server",
+    "description": "Operate cloud servers directly over SSH: run commands, transfer files, inspect hosts, with approval gates for destructive actions."
+  }
+}

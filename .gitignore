@@ -1,0 +1,14 @@
+node_modules/
+.pnpm-store/
+.tools/
+dist/
+build/
+coverage/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.local.yml
+.cordis-local/

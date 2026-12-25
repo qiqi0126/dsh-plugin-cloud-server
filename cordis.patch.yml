@@ -1,0 +1,21 @@
+# dsh-plugin-cloud-server bundle layer: registers the plugin row with a SAFE EXAMPLE config.
+# Referenced by package.json#dsh.bundle.patch; `insert` adds the row to the composed config.
+# Add or change servers in your profile's cordis.patch.yml by overriding the same id (restart DSH after editing).
+# SECURITY: never commit real hosts, usernames, passwords or private-key paths to a public repository.
+- insert:
+    - id: dsh-plugin-cloud-server
+      name: dsh-plugin-cloud-server
+      config:
+        defaultServer: win-server
+        approveDestructive: true
+        servers:
+          - id: win-server
+            name: Example Server (Windows Server 2022)
+            host: 203.0.113.10
+            port: 22
+            username: Administrator
+            auth: password
+            password: 'change-me'
+            os: windows
+            shell: auto
+            tags: [windows]
